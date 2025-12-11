@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora de dB (NIS)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <header class="card__header">
+        <h1>Calculadora de dB (NIS)</h1>
+      </header>
+
+      <div class="card__body">
+        <label for="intensidad" class="label">Intensidad (W/m²)</label>
+
+        <input
+          id="intensidad"
+          type="text"
+          inputmode="decimal"
+          placeholder="Ej: 0.0001  o  1e-10  o  1x10^-10"
+          aria-label="Intensidad en W por metro cuadrado"
+        />
+
+        <button id="btnCalcular">Calcular dB</button>
+      </div>
+
+      <footer class="card__footer">
+        <div id="resultado" class="resultado" aria-live="polite"></div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
